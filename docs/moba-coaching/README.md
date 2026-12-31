@@ -2,10 +2,11 @@
 
 [Five games and four pro comparisons](reviews/2026-12-19/README.md) cover when to leave a push, regroup after respawning and keep earning souls while rotating. Includes two offline maps.
 
-A standalone learning resource and resumable coaching session. December 14–21, 2026. The goal is to develop independent decision-making, not memorize a build or copy professional play.
+A standalone learning resource and resumable coaching session. December 14–31, 2026. The goal is to develop independent decision-making, not memorize a build or copy professional play.
 
 ## Start here
 
+- [December 30 · First match against people](sessions/2026-12-30-first-human-match.md) reviews a Vindicta win: what worked, four deaths, the build and what to practice next.
 - [December 21 · A deathless Hard win](sessions/2026-12-21-hard-win.md) breaks down a Vindicta win phase by phase and records the player's reasoning.
 - [December 21 · Leave on low health](sessions/2026-12-21.md) reviews a Vindicta win, three low-health deaths and a disputed game mode.
 - [December 20 · When is the fight over?](sessions/2026-12-20.md) covers 11 bot games, two late-game decisions, a beginner guide to denying and a nine-game practice plan.

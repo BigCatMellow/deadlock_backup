@@ -1,8 +1,20 @@
-# Current coaching checkpoint — December 21, 2026
+# Current coaching checkpoint — December 31, 2026
 
-**Latest game.** [Vindicta win, 12 / 0 / 22](sessions/2026-12-21-hard-win.md) against Hard bots, without a death and with 73% of the team's objective damage. At 13:45 all five allies were dead. The player took buildings alone and got out.
+**Latest game.** [First match against people](sessions/2026-12-30-first-human-match.md): Vindicta win, 8 / 4 / 13, with half the team's objective damage. This is the baseline for human matches. Keep it separate from bot games.
 
-**Current cue.** After every fight, look for an Assassinate shot on someone hurt and running. It dealt no hero damage in the Hard game. Next: avoid Walker and Patron damage, stay for the finish, and heal and shop in one trip when below half health.
+**Current cue.** Kill, check the map, then move. Look for a nearby teammate and for who is about to come back. Compare 12:26 (went forward alone, died) with 13:41 (stayed near teammates, building fell).
+
+**Build target.** Buy one defensive item before the second 3,200-soul item. The player bought no vitality items in this match.
+
+**Teaching note.** The player wants direct advice on what to improve, without back-and-forth. Do not end with a quiz.
+
+**Next check.** In the next human match, review what the player did after each kill. Independent use of the cue is unverified.
+
+## December 21 checkpoint
+
+**Hard bot game.** [Vindicta win, 12 / 0 / 22](sessions/2026-12-21-hard-win.md) against Hard bots, without a death and with 73% of the team's objective damage. At 13:45 all five allies were dead. The player took buildings alone and got out.
+
+**Cue at the time.** After every fight, look for an Assassinate shot on someone hurt and running. It dealt no hero damage in the Hard game. Next: avoid Walker and Patron damage, stay for the finish, and heal and shop in one trip when below half health.
 
 **Teaching note.** Ask why before calling a choice a mistake. The player's reason for few trooper kills, saving ammunition to deny, was sound in lane.
 
